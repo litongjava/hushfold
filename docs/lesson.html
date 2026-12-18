@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Hushfold · Privacy practice</title>
+  <link rel="icon" href="fold.svg">
+  <link rel="stylesheet" href="lesson.css">
+  <script defer src="captions.js"></script>
+  <script defer src="lesson.js"></script>
+</head>
+<body>
+  <header>
+    <a href="index.html"><strong><img src="fold.svg" alt="" width="34" height="34">Hushfold</strong><span lang="en">← Exercises</span></a>
+    <button id="language" lang="zh-Hans">中文</button>
+  </header>
+  <main>
+    <p class="label">AnomaPay &nbsp;/&nbsp; BNB Smart Chain</p>
+    <h1 id="headline"></h1>
+    <p id="lead"></p>
+    <div class="columns">
+      <section id="watch">
+        <video src="pitch.mp4" controls playsinline preload="metadata" lang="en"></video>
+        <div class="reading">
+          <div class="row"><span class="label" id="number"></span><div><button id="back">←</button><button id="forward">→</button></div></div>
+          <p id="caption"></p>
+        </div>
+      </section>
+      <section id="quiz" aria-labelledby="question">
+        <div class="row"><span class="label" id="step"></span><span id="score"></span></div>
+        <h2 tabindex="-1" id="question"></h2>
+        <div id="answers"></div>
+        <p id="feedback" role="status" aria-atomic="true"></p>
+        <button id="next" hidden></button>
+      </section>
+    </div>
+    <noscript>Enable local JavaScript for the bilingual lesson. 请启用本地 JavaScript 查看双语课程。</noscript>
+  </main>
+  <footer id="notice"></footer>
+</body>
+</html>

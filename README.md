@@ -2,7 +2,7 @@
 
 **A private payment can still end up in a public support post.** Hushfold lets a first-time AnomaPay user rehearse asking for help on BNB Smart Chain without sharing a real wallet, payment or screenshot.
 
-[Open the exercise](https://litongjava.github.io/hushfold/) · [Watch the 66-second pitch](https://litongjava.github.io/hushfold/pitch.mp4) · [English transcript with timings](docs/pitch.vtt) · [MIT license](LICENSE)
+[Open the exercise](https://litongjava.github.io/hushfold/) · [Video lesson & quiz / 双语课堂](https://litongjava.github.io/hushfold/lesson.html) · [Narrated pitch](https://litongjava.github.io/hushfold/pitch.mp4) · [English](docs/pitch.vtt) / [中文字幕](docs/pitch.zh.vtt) · [MIT license](LICENSE)
 
 ## Try one mistake in 30 seconds
 
@@ -12,6 +12,12 @@
 4. Try **Check my understanding**, then **Deposit** and **Withdrawal**. The address at either edge can be public even when ownership inside the pool is not. A forum post can newly associate a public address with the person posting.
 
 Keyboard: Tab to a field, Space to toggle, Enter to activate a button, Esc to close a dialog. Reset draft affects just the current example; reload to clear progress and first-attempt scores. The copy button selects the question for manual copying if browser clipboard access is unavailable.
+
+## Try the lesson in English or Chinese
+
+Open `docs/lesson.html` for the 1:44 walkthrough and four new questions. Jump between the 11 scenes with the arrows. The language button switches the transcript, questions and explanations without resetting your answers. The recording stays in English. The original three exercises are in English and have a separate score. Both pages work offline when you download the whole `docs` folder.
+
+打开 `docs/lesson.html`，点击「中文」切换字幕、题目和解析。英文旁白演示三个原始案例，另有四道新题。切换语言保留作答记录，刷新即清空。离线使用请保留整个 `docs` 目录。
 
 ## Why this is specific to AnomaPay
 
@@ -33,6 +39,6 @@ Run `node --test test/model.test.cjs` with a current Node.js release. No depende
 
 ## Boundaries
 
-- Independent education project for the BNB Privacy Hackathon, AnomaPay track. Started December 18, 2026. AI assisted with implementation, testing, writing and the captioned pitch. Not affiliated with Anoma.
+- Independent education project for the BNB Privacy Hackathon, AnomaPay track. Started December 18, 2026. AI assisted with implementation, testing, writing and the video. English narration was synthesized using an authorized voice. Not affiliated with Anoma.
 - No SDK integration, live RPC, analytics, persistence, wallet connection, payment, real address input, screenshot upload or automated posting. The exercise runs locally. Clicking an official reference leaves the exercise and needs internet access. If hosted, the host receives ordinary page requests.
 - These fictional examples do not inspect real screenshots, sanitize arbitrary text or assess timing and correlation risks. A zero count only means no extra facts in this exercise. Even general context may be sensitive in real life. Never share keys, recovery phrases, payment links or private screenshots.
