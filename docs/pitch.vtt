@@ -1,0 +1,45 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Hushfold helps new AnomaPay users on BNB Smart Chain
+practice asking for help before posting in public.
+
+00:00:06.000 --> 00:00:12.000
+River’s fictional support draft reveals a recipient, an amount
+and a private balance. Two details appear twice.
+
+00:00:12.000 --> 00:00:18.000
+Turn off the payment line. All three details are still visible
+because the mock screenshot contains another copy.
+
+00:00:18.000 --> 00:00:24.000
+Remove the screenshot too. The draft still names the network,
+the action and the status, so someone can help.
+
+00:00:24.000 --> 00:00:30.000
+Copy a general question generated from the case.
+It contains no personal balance, recipient or wallet label.
+
+00:00:30.000 --> 00:00:36.000
+A shielded transfer hides its parties and amount on-chain.
+It does not prevent a participant from sharing details.
+
+00:00:36.000 --> 00:00:42.000
+A deposit address is visible on-chain. Saying “that is my wallet”
+can connect the address to a public profile.
+
+00:00:42.000 --> 00:00:48.000
+The fix restores missing context and removes personal details.
+It can keep the pool total because that number is public.
+
+00:00:48.000 --> 00:00:54.000
+An exit address is public too. A dashboard screenshot can also
+expose an unrelated payment partner.
+
+00:00:54.000 --> 00:01:00.000
+Get an explanation after a mistake. Finish three checks
+and see your first-try score, stored only in this page session.
+
+00:01:00.000 --> 00:01:06.000
+Practice all three cases without a wallet, uploads or transactions.
+Hushfold is a teaching tool, not a guarantee of anonymity.

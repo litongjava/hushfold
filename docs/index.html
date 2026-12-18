@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+  <meta name="description" content="Practice asking for AnomaPay help without exposing a private payment. Three fictional BNB Smart Chain cases. No wallet or uploads.">
+  <title>Hushfold — AnomaPay privacy practice</title>
+  <link rel="icon" href="fold.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="model.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="wrap">
+    <div class="brand"><img src="fold.svg" width="36" height="36" alt=""> Hushfold</div>
+    <div class="header-actions"><span class="local">Offline exercise</span><button id="guide">Privacy guide <span aria-hidden="true">↗</span></button></div>
+  </header>
+  <main class="wrap">
+    <div class="intro">
+      <div>
+        <div class="kicker">AnomaPay <span> / </span> BNB Smart Chain</div>
+        <h1>What would your post reveal?</h1>
+        <p>Ask for help without exposing a payment. Keep the issue, cut the personal details.</p>
+      </div>
+      <div class="progress"><span id="score">0 / 3 complete</span><div id="marks" aria-hidden="true"><i></i><i></i><i></i></div></div>
+    </div>
+    <div class="toolbar">
+      <nav aria-label="Practice case" id="cases"></nav>
+      <button id="reset"><span aria-hidden="true">↺</span> Reset draft</button>
+    </div>
+    <div class="columns">
+      <section class="editor card" aria-labelledby="edit-title">
+        <div class="heading"><h2 id="edit-title">Include in your post</h2><span class="kicker">01 / Edit</span></div>
+        <p class="small" id="instruction"></p>
+        <div id="options"></div>
+        <div class="edit-foot"><span id="context"></span><button id="repair">Fix my draft <span aria-hidden="true">→</span></button></div>
+      </section>
+      <section class="preview card" aria-labelledby="preview-title">
+        <div class="heading"><h2 id="preview-title">Public preview</h2><span class="kicker">02 / Review</span></div>
+        <div class="post">
+          <div class="channel"><span class="avatar" aria-hidden="true">R</span> River <span>in #public-help</span></div>
+          <p id="message"></p>
+          <div id="photo" hidden><div class="kicker">Mock attachment</div><dl></dl></div>
+        </div>
+        <div class="verdict" role="status" aria-live="polite" aria-atomic="true">
+          <h3 id="summary"></h3><p id="hint"></p>
+        </div>
+        <div id="export" hidden>
+          <div class="heading"><span class="kicker">General question</span><button id="copy">Copy question</button></div>
+          <p id="template"></p><span id="notice" role="status"></span>
+        </div>
+        <button id="quiz" disabled>Check my understanding <span aria-hidden="true">→</span></button>
+      </section>
+    </div>
+    <aside class="evidence" aria-labelledby="why-title">
+      <div class="heading"><h2 id="why-title">What changed for a reader?</h2><button id="explain">How this works</button></div>
+      <p id="lesson"></p><ul id="reasons"></ul>
+    </aside>
+    <noscript>Enable local JavaScript to run the exercise. Nothing is sent to a server.</noscript>
+  </main>
+  <footer class="wrap"><span>Fictional examples only · No uploads, wallets or posts</span><span>Independent exercise · Not affiliated with Anoma</span></footer>
+  <dialog id="reference" aria-labelledby="reference-title">
+    <form method="dialog"><button class="close" aria-label="Close privacy guide">×</button></form>
+    <div class="kicker">Field notes / AnomaPay V1</div>
+    <h2 id="reference-title">Private to whom?</h2>
+    <p>What the chain shows and what you publish are two different questions.</p>
+    <dl class="guide">
+      <dt>01 &nbsp; Deposit or withdrawal</dt>
+      <dd>The wallet at the entry or exit is visible on-chain. Saying “this is my wallet” can connect public history to a social identity.</dd>
+      <dt>02 &nbsp; Inside the shielded pool</dt>
+      <dd>The pool total is public, not your individual share. For an internal transfer, neither party nor the amount is shown on-chain. The parties still know about their payment.</dd>
+      <dt>03 &nbsp; Processing services</dt>
+      <dd>Proving and transaction services currently see data needed to process the transfer. Shielded does not mean anonymous to everyone.</dd>
+      <dt>04 &nbsp; This exercise</dt>
+      <dd>Each selected line or attachment contributes facts to the preview. Repeated facts count once. Remove every copy and keep the network, action and symptom. The fix changes the fewest switches under these rules. A public pool total is optional.</dd>
+    </dl>
+    <p class="small">These are fictional posts, not a scan or safety guarantee. Even the network, timing or status can be sensitive. Never post a recovery phrase, key, claim link or real dashboard screenshot.</p>
+    <h3>Official reading <span class="small">· opens online</span></h3>
+    <div class="sources">
+      <a href="https://docs.anoma.net/anoma-pay-introduction" target="_blank" rel="noreferrer">Introduction ↗</a>
+      <a href="https://docs.anoma.net/anoma-pay-privacy-guarantees" target="_blank" rel="noreferrer">Privacy guarantees ↗</a>
+      <a href="https://docs.anoma.net/transfers" target="_blank" rel="noreferrer">Transfers ↗</a>
+    </div>
+  </dialog>
+  <dialog id="check" aria-labelledby="question">
+    <form method="dialog"><button class="close" aria-label="Close question">×</button></form>
+    <div id="quiz-name" class="kicker"></div>
+    <h2 id="question"></h2><div id="answers"></div>
+    <p id="feedback" role="status"></p>
+    <button id="next" hidden></button>
+  </dialog>
+</body>
+</html>
